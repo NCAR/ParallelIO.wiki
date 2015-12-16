@@ -1,6 +1,7 @@
 Welcome to the ParallelIO wiki!
 
-We are working on improving the cmake build process and simplifying theses instructions, but for now here is how to build pio2 on a cray system:
+pio2 has a new cmake system, and is documented [here.](https://github.com/NCAR/ParallelIO)
+These instructions apply to pio1.x:
 
 #First get a copy of the source code from git:
 git clone https://github.com/PARALLELIO/ParallelIO.git  pio    
